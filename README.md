@@ -1,24 +1,12 @@
-<p align="center">Hi there 👋</p>
+<p align="center"><strong>Oevery</strong></p>
 
 <p align="center">
-  <samp>
-    <a href="https://www.oevery.me">me</a> ·
-    <a href="https://t.me/moonbegonia">telegram</a>
-  </samp>
+  Building tools and apps that I find interesting or useful.<br>
+  Exploring with AI in software development and everyday life.
 </p>
 
 <p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://oevery-gh-readme-stats.vercel.app/api?username=oevery&show_icons=true&layout=compact&hide_border=true&theme=tokyonight">
-    <source media="(prefers-color-scheme: light)" srcset="https://oevery-gh-readme-stats.vercel.app/api?username=oevery&show_icons=true&layout=compact&hide_border=true&theme=default">
-    <img width="400" alt="GitHub Stats" src="https://oevery-gh-readme-stats.vercel.app/api?username=oevery&show_icons=true&layout=compact&hide_border=true&theme=default">
-  </picture>
+  <a href="https://www.oevery.me">Website</a> ·
+  <a href="https://github.com/xova-dev">Xova</a> ·
+  <a href="https://t.me/moonbegonia">Telegram</a>
 </p>
-
-<!-- <p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://oevery-gh-readme-stats.vercel.app/api/top-langs/?username=oevery&show_icons=true&layout=compact&hide_border=true&theme=tokyonight">
-    <source media="(prefers-color-scheme: light)" srcset="https://oevery-gh-readme-stats.vercel.app/api/top-langs/?username=oevery&show_icons=true&layout=compact&hide_border=true&theme=default">
-    <img width="400" alt="Top Languages" src="https://oevery-gh-readme-stats.vercel.app/api/top-langs/?username=oevery&show_icons=true&layout=compact&hide_border=true&theme=default">
-  </picture>
-</p> -->
